@@ -35285,5 +35285,12 @@
     "author": "U-ways E.",
     "description": "Fuzzy-find any file or directory under a root and insert its path at the cursor. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "u-ways/obsidian-insert-path"
+  },
+  {
+    "id": "otoha-tts",
+    "name": "Otoha TTS",
+    "author": "Otoha",
+    "description": "Read the current note aloud with sentence highlighting and smooth follow-scrolling, using your device voice or local neural voices.",
+    "repo": "spacegrowth/otoha-tts"
   }
 ]
